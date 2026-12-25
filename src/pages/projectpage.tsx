@@ -16,7 +16,7 @@ export default function ProjectPage() {
 
   return (
     <article>
-      <header className="project-head" style={{ background: project.color }}>
+      <header className="project-head">
         <div className="wrap">
           <Link to="/#projects" className="back">Back to projects</Link>
           <h1>{project.title}</h1>
